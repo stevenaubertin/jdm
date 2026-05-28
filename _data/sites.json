@@ -24080,6 +24080,14 @@
         "domains": ["worldanvil.com"]
     },
     {
+        "name": "WorthPoint",
+        "url": "https://worthpoint.my.site.com/FAQ/s/article/Account-Deletion-in-Mobile-App",
+        "difficulty": "hard",
+        "notes": "Cancel any active subscription first. The account can be deleted in the mobile app, or by emailing customer support to request deletion; some data may be retained for legal and fraud-prevention purposes.",
+        "email": "support@worthpoint.com",
+        "domains": ["worthpoint.com"]
+    },
+    {
         "name": "WOT (Web Of Trust)",
         "url": "https://support.mywot.com/hc/en-us/articles/115002805334-How-can-I-delete-my-account",
         "difficulty": "easy",
