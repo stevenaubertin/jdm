@@ -13402,6 +13402,16 @@
         ]
     },
     {
+        "name": "Merchbar",
+        "url": "https://help.merchbar.com/hc/en-us/requests/new",
+        "difficulty": "hard",
+        "notes": "Account deletion requires contacting the Fan Support Team via the request form with \"Delete My Account\" as the subject and your first name, last name, and e-mail address. They respond within 30 days. Certain records (payments, customer service) are retained for legal and accounting purposes.",
+        "domains": [
+            "merchbar.com",
+            "help.merchbar.com"
+        ]
+    },
+    {
         "name": "Mes Services Étudiant",
         "url": "https://www.messervices.etudiant.gouv.fr/envole/message/new",
         "difficulty": "hard",
